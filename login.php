@@ -81,7 +81,7 @@ a {
         <input type="password" name="password" placeholder="Password" required>
         <button type="submit" name="submit">Login</button>
     </form>
-    <a href="register.html">Create account</a>
+    <a href="signup.php">Create account</a>
 </div>
 
 </body>

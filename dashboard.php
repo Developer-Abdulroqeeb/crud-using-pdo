@@ -85,7 +85,7 @@ $user = $stmt->fetchAll(PDO::FETCH_ASSOC);
               <button class="action-btn view" name="submit" type="submit">View</button>
                     </form>
        
-                    <form method="post">
+                    <form method="post" action="edit.php">
               <input type="hidden" value="<?php echo $users['id'] ?>" name="userid">
               <button class="action-btn edit" type="submit">edit</button>
                     </form>
